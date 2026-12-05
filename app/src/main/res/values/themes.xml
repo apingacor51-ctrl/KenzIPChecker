@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Kenz" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#020409</item>
+        <item name="android:statusBarColor">#020409</item>
+        <item name="android:navigationBarColor">#020409</item>
+    </style>
+</resources>
